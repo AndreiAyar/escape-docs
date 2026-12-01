@@ -80,6 +80,8 @@ The black box turns a lost ride into a timeline of decisions and findings. Spark
 
 Active rides live in Fastify memory, while the browser saves enough information to reconnect after a refresh and restore the conversation. Restarting the API expires active rides. NATS recordings survive container restarts in a persistent volume, and PostgreSQL keeps the manual passages separately.
 
+Currently live at [https://ride.ayar.ro](https://ride.ayar.ro) 
+
 ## Development notes
 
 Escape is a playable demo with simulated instruments and scripted roadside situations. Radio replies use OpenRouter; when it is unavailable, you can still use the game controls. The original garage has local chat rules, and the debrief can explain recorded outcomes without a model key.
